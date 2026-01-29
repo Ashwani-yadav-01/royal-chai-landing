@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Royal Chai – Brew the Royal Tradition</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    :root {
+  --bg: #fbf5e6;
+  --gold: #c9a24d;
+  --dark: #3b2a22;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg);
+  font-family: 'Inter', sans-serif;
+  color: var(--dark);
+}
+
+/* Launching Soon */
+.launching {
+  position: fixed;
+  top: 24px;
+  right: 32px;
+  background: var(--gold);
+  color: black;
+  padding: 10px 22px;
+  border-radius: 999px;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+/* Layout */
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 120px 20px 60px;
+  text-align: center;
+}
+
+/* Logo */
+.logo {
+  width: 150px;
+  margin-bottom: 5px;
+}
+
+/* Typography */
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 64px;
+  margin-bottom: 10px;
+}
+
+.tagline {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  color: var(--gold);
+  font-size: 22px;
+  margin-bottom: 30px;
+}
+
+.description {
+  max-width: 650px;
+  margin: 0 auto 60px;
+  line-height: 1.7;
+}
+
+/* Image */
+.image-wrapper {
+  border: 3px solid var(--gold);
+  border-radius: 24px;
+  padding: 10px;
+  margin-bottom: 50px;
+}
+
+.image-wrapper img {
+  width: 100%;
+  border-radius: 18px;
+}
+
+/* Signup */
+.signup {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.input-box {
+  display: flex;
+  align-items: center;
+  background: white;
+  border: 2px solid var(--gold);
+  border-radius: 10px;
+  padding: 12px;
+  min-width: 260px;
+}
+
+.input-box i {
+  margin-right: 10px;
+  color: var(--gold);
+}
+
+.input-box input {
+  border: none;
+  outline: none;
+  font-size: 14px;
+  width: 100%;
+}
+
+.signup button {
+  background: var(--gold);
+  border: none;
+  padding: 14px 28px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+/* Socials */
+.socials {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+}
+
+.socials a {
+  width: 42px;
+  height: 42px;
+  border: 2px solid var(--gold);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold);
+  text-decoration: none;
+}
+
+/* Footer */
+footer {
+    background-color:var(--gold);
+    color: black;
+  text-align: center;
+  padding: 30px;
+  font-size: 16px;
+  opacity: 0.7;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 44px;
+  }
+}
+
+  </style>
+</head>
+<body>
+
+  <div class="launching">LAUNCHING SOON</div>
+
+  <main class="container">
+
+    <img src="Royal Chai Logo.png" alt="Royal Chai Logo" class="logo"/>
+
+    <h1>Royal Chai</h1>
+
+    <p class="tagline">"Brew the Royal Tradition"</p>
+
+    <p class="description">
+      Experience the authentic flavors of royal Indian households with our premium
+      instant chai tea premix. Crafted with the finest spices and time-honored recipes,
+      each cup brings warmth, elegance, and heritage.
+    </p>
+
+    <div class="image-wrapper">
+      <img src="Royal Chai Experience.png" alt="Royal Chai Experience"/>
+    </div>
+
+    <form class="signup" onsubmit="handleSubmit(event)">
+      <div class="input-box">
+        <i class="fa-regular fa-envelope"></i>
+        <input type="email" placeholder="Enter your email" required />
+      </div>
+      <button type="submit">Sign Up</button>
+    </form>
+
+    <div class="socials">
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-x-twitter"></i></a>
+    </div>
+
+  </main>
+
+  <footer>
+    © 2024 Royal Chai. Crafted with tradition and love.
+  </footer>
+
+  <script src="script.js">
+    function handleSubmit(e) {
+  e.preventDefault();
+  alert("Thank you! You'll hear from Royal Chai soon ☕");
+}
+
+  </script>
+</body>
+</html>
